@@ -14,9 +14,9 @@
 </head>
 <body>
 <h1>Bond Buddies - Privacy Policy</h1>
-<p class="muted">Last updated: December 16, 2026</p>
+<p class="muted">Last updated: December 16, 2026 (rankings added)</p>
 
-<p>Bond Buddies ("the app") is a puzzle game made by Pocketlark Studio ("we", "us"). This policy explains what information the app uses and why. We do not ask you to create an account, and we do not collect your name, email address, contacts, photos or precise location.</p>
+<p>Bond Buddies ("the app") is a puzzle game made by Pocketlark Studio ("we", "us"). This policy explains what information the app uses and why. We do not ask you to create an account or sign in, and we do not collect your name, email address, contacts, photos or precise location.</p>
 
 <h2>1. Information stored only on your device</h2>
 <p>Your game progress (levels completed, stars, collection, hint balance) and your settings (sound and music volume) are saved locally on your device. This data is not sent to us. It is removed when you uninstall the app or clear its data.</p>
@@ -40,32 +40,43 @@
 </ul>
 <p>Remote Config downloads game settings (for example how often ads between levels may appear). This data is processed by Google for us as described in <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>. We only see it as aggregated reports, not tied to your identity.</p>
 
-<h2>4. Your consent and choices</h2>
+<h2>4. Rankings (Daily and World)</h2>
+<p>The app has optional Daily and World rankings, run on Google Firebase Authentication and Cloud Firestore (services of Google LLC, data stored in the United States). The first time you open the rankings or finish a Daily Challenge, the app creates an <strong>anonymous</strong> Firebase account for this install: a random user ID, with no email, password, phone number or name. The rankings store:</p>
+<ul>
+  <li>Your random user ID</li>
+  <li>Your ranking name. It is always built from our own word list (for example "Bubbly Oxygen#4821"), so it cannot contain your real name. Other players can see it.</li>
+  <li>Daily Challenge results: the day, the number of moves, the list of moves you made, the number of undos and restarts, and the time spent on the puzzle. Other players can see the moves count, undos/restarts and time; the app uses the move list to check that results are real.</li>
+  <li>World ranking: how many levels you have cleared, how many of them in the best possible number of moves, your total play time, and when you reached your current score. Other players can see these.</li>
+</ul>
+<p>This data is used only to show the rankings. Daily results are kept so that rankings can be shown and may be removed by us at any time; your World ranking entry is kept until you delete it.</p>
+<p><strong>Deleting your ranking data:</strong> in the app, open Settings and tap "Delete my ranking data". This deletes your World ranking entry, your Daily results and the anonymous account. Your game progress on your device is not affected. You can also ask us to delete it by following the steps on <a href="https://supasitappdev.github.io/bond-buddies-privacy/delete.html">this page</a>.</p>
+
+<h2>5. Your consent and choices</h2>
 <ul>
   <li><strong>EEA, UK and Switzerland:</strong> the app asks for your consent using Google's User Messaging Platform before personalized ads are shown. You can change your choice at any time from <em>Settings &gt; Privacy Options</em> in the app.</li>
   <li><strong>All users:</strong> you can reset your Advertising ID or opt out of ad personalization in your device settings (on Android: <em>Settings &gt; Google &gt; Ads</em>, or <em>Settings &gt; Privacy &gt; Ads</em>).</li>
   <li><strong>Remove Ads:</strong> buying "Remove Ads" turns off banner and interstitial ads. Rewarded ads remain optional and are shown only when you choose to watch one.</li>
 </ul>
 
-<h2>5. In-app purchases</h2>
+<h2>6. In-app purchases</h2>
 <p>Purchases are processed by Google Play. We never see or store your payment card details. The app only receives confirmation of which product was purchased, so that it can unlock it and restore it on request. Google's handling of payment information is covered by Google's Privacy Policy.</p>
 
-<h2>6. Children</h2>
+<h2>7. Children</h2>
 <p>The app is not directed at children under 13, and we do not knowingly collect personal information from children. Ads in the app are limited to content rated for general and parental-guidance audiences. If you believe a child has provided personal information, please contact us and we will help remove it.</p>
 
-<h2>7. Data sharing and sale</h2>
-<p>We do not sell your personal information. Apart from the advertising, analytics and payment services described above, we do not share data with third parties.</p>
+<h2>8. Data sharing and sale</h2>
+<p>We do not sell your personal information. Apart from the advertising, analytics, rankings and payment services described above, we do not share data with third parties.</p>
 
-<h2>8. Security and retention</h2>
-<p>Data sent by the Google Mobile Ads SDK is encrypted in transit. Locally saved game data stays on your device until you delete the app or its data. Retention of advertising data by Google is described in Google's Privacy Policy.</p>
+<h2>9. Security and retention</h2>
+<p>Data sent by the Google Mobile Ads SDK and to the rankings is encrypted in transit. Locally saved game data stays on your device until you delete the app or its data. Retention of advertising data by Google is described in Google's Privacy Policy.</p>
 
-<h2>9. Your rights</h2>
-<p>Depending on where you live (for example under the GDPR or the CCPA/CPRA), you may have rights to access, delete or object to the processing of your personal data. Because we do not hold personal data that identifies you, most requests are best handled through your device's ad settings or directly with Google. You can still contact us with any question.</p>
+<h2>10. Your rights</h2>
+<p>Depending on where you live (for example under the GDPR or the CCPA/CPRA), you may have rights to access, delete or object to the processing of your personal data. Ranking data can be deleted at any time as described in section 4. For advertising and analytics data, requests are best handled through your device's ad settings or directly with Google. You can still contact us with any question.</p>
 
-<h2>10. Changes to this policy</h2>
+<h2>11. Changes to this policy</h2>
 <p>We may update this policy when the app changes. The "Last updated" date above will show the latest version.</p>
 
-<h2>11. Contact</h2>
+<h2>12. Contact</h2>
 <p>Pocketlark Studio<br>Email: <a href="mailto:supasit.appdev@gmail.com">supasit.appdev@gmail.com</a></p>
 </body>
 </html>
